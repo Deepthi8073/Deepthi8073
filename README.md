@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I'm Deepthi S 👋
 
 <!--
 **Deepthi8073/Deepthi8073** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
